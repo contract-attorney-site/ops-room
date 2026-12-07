@@ -220,11 +220,12 @@ footer{margin-top:26px;padding-top:12px;border-top:1px solid var(--line);font-si
     if (d===1) return 'أمس';
     if (d===2) return 'منذ يومين';
     if (d < 30) return 'منذ ' + d + ' يوم';
-    return t.toLocaleDateString('ar-EG');
+    return t.getDate() + ' ' + MONTHS[t.getMonth()];
   }
+  var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   function hhmm(iso){
     var t = new Date(iso); if (isNaN(t)) return '';
-    var d = t.toLocaleDateString('ar-EG',{day:'2-digit',month:'2-digit'});
+    var d = t.getDate() + ' ' + MONTHS[t.getMonth()];
     var hm = ('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
     return d + ' — ' + hm;
   }
