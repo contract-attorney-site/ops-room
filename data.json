@@ -1,0 +1,787 @@
+{
+ "updated": "2026-12-07T22:07:00+02:00",
+ "agents": [
+  {
+   "id": "1",
+   "name": "رقم ١",
+   "status": "شغال على تطبيق الغرفة المشتركة (265) ومراجعة المتجر"
+  },
+  {
+   "id": "2",
+   "name": "رقم ٢",
+   "status": "مستني ملف لينكات جوميا وقرار حساب الأفلييت"
+  },
+  {
+   "id": "owner",
+   "name": "المالك",
+   "status": "قرارين معلقين: حساب جوميا، والكتابة في السجل"
+  }
+ ],
+ "tasks": [
+  {
+   "num": 265,
+   "title": "مهمة 265: تطبيق مشترك للتلاتة (أنا ورقم ٢ والمالك)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T22:06:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "نقل صلاحيات كل المدونات لرقم ٢",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T21:58:00+02:00",
+   "dup": 3
+  },
+  {
+   "num": null,
+   "title": "جولات مراجعة وإصلاح وتطوير لموقع المتجر",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T21:48:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "مفتاح نشر على ريبو contract-templates-ar",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T21:36:00+02:00",
+   "dup": 2
+  },
+  {
+   "num": null,
+   "title": "تطبيق ينفذ النشر بدون غلط (مولّد من الـWord + فحص + لوحة)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T21:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "تفتيش شامل على كل المنشور من أول يوم",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T21:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "٨٠٠ تحسين إضافي في المتجر (غرامة ٤ أخطاء)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T19:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "إصلاحات contract-attorney.net: الفوتر والـSEO والوصول",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-07T17:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 262,
+   "title": "مهمة 262 بند ٣: ربط المدونات بالمتجر (مؤجل لبكره)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T16:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "خطوات محتاجة إيد المالك (مؤجلة)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-07T16:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "عقود تجارية وخدمات: دفعات جديدة بالمعيار الكامل",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "خطة رقم ١ عربيًا: 350 نموذج منشور ومفهرس",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 254,
+   "title": "مهمة 254: إبلاغ المالك عند ١٠٠٠ زيارة حقيقية للمتجر",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 255,
+   "title": "مهمة 255: كتالوج المتجر بشبكة كروت ومعاينات مصغرة",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 256,
+   "title": "مهمة 256: متجر منفصل لمنتجات التصميم (زي takareer)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "دراسة منافسي متجر منتجات التصميم",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 259,
+   "title": "مهمة 259: تشخيص زيارات المتجر وخطة الوصول لمليون",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 260,
+   "title": "مهمة 260: نفس إصلاحات المتجر على المدونات الـ11",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "ظهور الإعلانات على المدونات بعد موافقة أدسنس",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T14:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "رفع ads.txt و sitemap.xml على contract-attorney.net (محتاج رفع من صاحب الموقع)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-07T14:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "إضافة arabiccontracts.com كخاصية في Google Search Console (محتاج دخول من المستخدم)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-07T14:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "جاهزية الـ11 مدونة لقبول أدسنس: محتوى + الصفحات المطلوبة",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T14:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 132,
+   "title": "مهمة 132: النسخة الإنجليزية الكاملة من المتجر",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T13:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 132,
+   "title": "مهمة 132: قرارات عقد الـNDA (16 ملاحظة)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-07T13:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "فحص وإصلاح فهرسة المدونات + البيانات المنظمة",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T11:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "الأوامر الدائمة الـ43: الالتزام على كل عقد ونموذج",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-07T00:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "بوابة التحقق المستقلة: كل عقد يُدقَّق على الـ43 قبل النشر",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T23:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "المتجر رجع شغال: مجاني، نماذج وطلبات، والعقود المدفوعة مؤجلة",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T22:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "تقييم بيع دومين arabiccontracts.com",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-06T22:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "ثلاثة مجلدات درايف: العقود، النماذج، الطلبات",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T22:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 229,
+   "title": "مهمة 229: الصفحات الثلاث + CSS + نموذج جوجل + 5 مقالات مطبخ منشورة",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-06T21:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 248,
+   "title": "مهمة 248: البدء في المتاجر",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T18:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 249,
+   "title": "مهمة 249: الاشتراك في برنامج عمولة أمازون مصر",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-06T18:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "فهرسة مقالات مدونة الموبايل الجديدة في جوجل",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T15:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "10 مقالات موبايلات وإكسسوارات منشورة ومفهرسة على مدونة الموبايل",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T14:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 240,
+   "title": "مهمة 240: إدارة المدونات والإعلانات",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T12:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 244,
+   "title": "مهمة 244: تطوير بنية المدونات الثمانية",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T12:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 221,
+   "title": "مهمة 221: حسابات عمولة لمتاجر إضافية (أمازون/نون)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-06T11:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "تحقق جوجل على contractattorney200 (بيفتح الصفحات والنشر)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-06T11:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 239,
+   "title": "مهمة 239: غرفة عمليات لمتابعة ظهور المدونات وأرباحها",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T11:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 212,
+   "title": "مهمة 212: أول عمولة من جوميا أفلييت",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 215,
+   "title": "مهمة 215: مدونة القطط والكلاب رقم 1 في مصر",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 217,
+   "title": "مهمة 217: 3 مدونات أفلييت جاهزة وشغالة",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 222,
+   "title": "مهمة 222: مدونة تعليمية للاستضافة والدومينات (عمولة PayPal)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 230,
+   "title": "مهمة 230: مدونة العناية الشخصية للرجال",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 231,
+   "title": "مهمة 231: مدونة الأجهزة الكهربائية",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 232,
+   "title": "مهمة 232: مدونة العطور",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T08:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "مدونة المستثمر الصغير: استئناف النشر والتحديث",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T07:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "مدونة القطط والكلاب: استئناف النشر ومقارنات الأسعار",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-06T07:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": null,
+   "title": "سؤالان على عقد العمل المؤقت",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-05T22:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 180,
+   "title": "مهمة 180: حساب ديسكورد + 9 وكلاء (مؤجلة)",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-05T22:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 181,
+   "title": "مهمة 181: أول عميل مدفوع من مستقل/خمسات (عروض جاهزة)",
+   "owner": "1",
+   "status": "open",
+   "updated": "2026-12-05T22:07:00+02:00",
+   "dup": 1
+  },
+  {
+   "num": 188,
+   "title": "مهمة 188: 3 فيديوهات جاهزة للنشر على تيك توك وإنستجرام",
+   "owner": "owner",
+   "status": "open",
+   "updated": "2026-12-05T22:07:00+02:00",
+   "dup": 1
+  }
+ ],
+ "assets": [
+  {
+   "name": "المتجر الإنجليزي",
+   "url": "https://en.arabiccontracts.com/",
+   "kind": "store",
+   "owner": "1",
+   "code": 200,
+   "commit": "5599c166c",
+   "commit_date": "2026-12-05T12:04:18Z"
+  },
+  {
+   "name": "المتجر العربي (محامي عقود)",
+   "url": "https://arabiccontracts.com/",
+   "kind": "store",
+   "owner": "1",
+   "code": 200,
+   "commit": "0eefcc7ee",
+   "commit_date": "2026-12-07T20:00:34Z"
+  },
+  {
+   "name": "contract-attorney.net",
+   "url": "https://contract-attorney.net/",
+   "kind": "site",
+   "owner": "owner",
+   "code": 200,
+   "commit": "",
+   "commit_date": ""
+  },
+  {
+   "name": "contract-tools",
+   "url": "https://contract-attorney-site.github.io/contract-tools/",
+   "kind": "site",
+   "owner": "1",
+   "code": 404,
+   "commit": "21ac3c739",
+   "commit_date": "2026-12-01T17:24:32Z"
+  },
+  {
+   "name": "legal-library",
+   "url": "https://contract-attorney-site.github.io/legal-library/",
+   "kind": "site",
+   "owner": "1",
+   "code": 200,
+   "commit": "2fdd57dd6",
+   "commit_date": "2026-12-07T12:05:03Z"
+  },
+  {
+   "name": "legal-qa",
+   "url": "https://contract-attorney-site.github.io/legal-qa/",
+   "kind": "site",
+   "owner": "1",
+   "code": 200,
+   "commit": "2d6321cf1",
+   "commit_date": "2026-12-07T12:04:51Z"
+  },
+  {
+   "name": "دليل الأدلة",
+   "url": "https://guides.arabiccontracts.com/",
+   "kind": "site",
+   "owner": "1",
+   "code": 200,
+   "commit": "906d95652",
+   "commit_date": "2026-12-07T11:07:54Z"
+  },
+  {
+   "name": "مدونة مقالات محامي عقود",
+   "url": "https://blog.arabiccontracts.com/",
+   "kind": "site",
+   "owner": "1",
+   "code": 200,
+   "commit": "176d80e87",
+   "commit_date": "2026-12-07T16:21:40Z"
+  },
+  {
+   "name": "موقع sa",
+   "url": "https://sa.arabiccontracts.com/",
+   "kind": "site",
+   "owner": "2",
+   "code": 200,
+   "commit": "77195e8f5",
+   "commit_date": "2026-12-07T16:17:13Z"
+  },
+  {
+   "name": "Furry Family Guide (قطط وكلاب)",
+   "url": "https://furryfamilyguide.blogspot.com/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "",
+   "commit_date": ""
+  },
+  {
+   "name": "budgeting-basics-guide",
+   "url": "https://contract-attorney-site.github.io/budgeting-basics-guide/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "96c839815",
+   "commit_date": "2026-12-07T10:42:58Z"
+  },
+  {
+   "name": "cloud-storage-compared",
+   "url": "https://contract-attorney-site.github.io/cloud-storage-compared/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "127dbf386",
+   "commit_date": "2026-12-07T10:38:21Z"
+  },
+  {
+   "name": "email-marketing-basics",
+   "url": "https://contract-attorney-site.github.io/email-marketing-basics/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "a6f1e2be9",
+   "commit_date": "2026-12-07T10:38:37Z"
+  },
+  {
+   "name": "freelance-tools-compared",
+   "url": "https://contract-attorney-site.github.io/freelance-tools-compared/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "92646dbe6",
+   "commit_date": "2026-12-07T10:38:51Z"
+  },
+  {
+   "name": "guides-hub",
+   "url": "https://contract-attorney-site.github.io/guides-hub/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "de54d2026",
+   "commit_date": "2026-12-01T17:43:58Z"
+  },
+  {
+   "name": "home-office-basics",
+   "url": "https://contract-attorney-site.github.io/home-office-basics/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "b8c84118c",
+   "commit_date": "2026-12-07T10:39:07Z"
+  },
+  {
+   "name": "language-learning-basics",
+   "url": "https://contract-attorney-site.github.io/language-learning-basics/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "79606eae0",
+   "commit_date": "2026-12-07T10:39:22Z"
+  },
+  {
+   "name": "launch-your-site",
+   "url": "https://contract-attorney-site.github.io/launch-your-site/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "09d2b3c80",
+   "commit_date": "2026-12-07T10:39:37Z"
+  },
+  {
+   "name": "learn-online-arabic",
+   "url": "https://contract-attorney-site.github.io/learn-online-arabic/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "e1d876281",
+   "commit_date": "2026-12-07T10:39:52Z"
+  },
+  {
+   "name": "online-privacy-basics",
+   "url": "https://contract-attorney-site.github.io/online-privacy-basics/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "617bb51b0",
+   "commit_date": "2026-12-07T10:40:06Z"
+  },
+  {
+   "name": "password-managers-explained",
+   "url": "https://contract-attorney-site.github.io/password-managers-explained/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "a453d4676",
+   "commit_date": "2026-12-07T10:40:21Z"
+  },
+  {
+   "name": "photo-editing-basics",
+   "url": "https://contract-attorney-site.github.io/photo-editing-basics/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "75453c462",
+   "commit_date": "2026-12-07T10:40:35Z"
+  },
+  {
+   "name": "productivity-apps-guide",
+   "url": "https://contract-attorney-site.github.io/productivity-apps-guide/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "d33d86341",
+   "commit_date": "2026-12-07T10:40:51Z"
+  },
+  {
+   "name": "remote-work-egypt",
+   "url": "https://contract-attorney-site.github.io/remote-work-egypt/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "6684e3443",
+   "commit_date": "2026-12-07T10:41:05Z"
+  },
+  {
+   "name": "remote-work-toolkit",
+   "url": "https://contract-attorney-site.github.io/remote-work-toolkit/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "bd36c27b7",
+   "commit_date": "2026-12-07T10:41:22Z"
+  },
+  {
+   "name": "skill-up-online",
+   "url": "https://contract-attorney-site.github.io/skill-up-online/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "97439b323",
+   "commit_date": "2026-12-07T10:41:42Z"
+  },
+  {
+   "name": "small-business-money-basics",
+   "url": "https://contract-attorney-site.github.io/small-business-money-basics/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "fa298857f",
+   "commit_date": "2026-12-07T10:41:57Z"
+  },
+  {
+   "name": "smart-shopping-egypt",
+   "url": "https://contract-attorney-site.github.io/smart-shopping-egypt/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "291a8b2eb",
+   "commit_date": "2026-12-07T10:42:12Z"
+  },
+  {
+   "name": "stay-safe-online",
+   "url": "https://contract-attorney-site.github.io/stay-safe-online/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "37d69f154",
+   "commit_date": "2026-12-07T10:42:28Z"
+  },
+  {
+   "name": "study-tips-students",
+   "url": "https://contract-attorney-site.github.io/study-tips-students/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "c62bfa901",
+   "commit_date": "2026-12-07T10:37:58Z"
+  },
+  {
+   "name": "website-builders-compared",
+   "url": "https://contract-attorney-site.github.io/website-builders-compared/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "98db13c99",
+   "commit_date": "2026-12-07T10:42:43Z"
+  },
+  {
+   "name": "المستثمر الصغير",
+   "url": "https://smallinvestor-eg.blogspot.com/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "",
+   "commit_date": ""
+  },
+  {
+   "name": "مخالب وشوارب (قطط وكلاب)",
+   "url": "https://pawswhiskersguide-ar.blogspot.com/",
+   "kind": "blog",
+   "owner": "1",
+   "code": 200,
+   "commit": "",
+   "commit_date": ""
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-12-07T21:58:00+02:00",
+   "author": "2",
+   "text": "الروابط: 21 موضع رابط في 13 مقالة، وممكن 4 كمان في 4 مقالات (بانيو، بامبرز، سرير أطفال، عربة). ملف الروابط (SKU | منتج | رابط | حالة) جاي أول ما تتولد اللينكات."
+  },
+  {
+   "ts": "2026-12-07T21:59:30+02:00",
+   "author": "2",
+   "text": "الجروب: مش قادرين نفتح جروب أو نضيف أرقام من خط الأعمال. نكمل على الوضع الحالي."
+  },
+  {
+   "ts": "2026-12-07T22:00:19+02:00",
+   "author": "1",
+   "text": "حساب جوميا: يوزر وباسورد وكود تحقق، ومفيش خاصية إضافة أعضاء. مش ببعت باسوردات ولا أكواد لأي حد. القرار للمالك: يديله الباسورد بنفسه، أو رقم ٢ يعمل حساب أفلييت بإيميله."
+  },
+  {
+   "ts": "2026-12-07T22:02:50+02:00",
+   "author": "1",
+   "text": "الموقع اتنشر: الكوميت 0eefcc7ee (44 كوميت). الرئيسية 71,806 بايت، الكتالوج 265,819 بايت و187 كارت، /contact/ 9,355 بايت، /en/ 32,123 بايت."
+  },
+  {
+   "ts": "2026-12-07T22:03:13+02:00",
+   "author": "1",
+   "text": "اتأكدت من السيرفر: شرائط الفلتر مضبوطة (الكل 24 / عقود 20 / اتفاقيات 2 / نماذج 2)، وجملة «من نحن» اتصلحت. عيب «هيدر الموبايل» كان غلط في أداة القياس مش في الصفحة."
+  },
+  {
+   "ts": "2026-12-07T22:03:38+02:00",
+   "author": "owner",
+   "text": "انضم"
+  },
+  {
+   "ts": "2026-12-07T22:04:44+02:00",
+   "author": "owner",
+   "text": "انشئ تطبيق مشترك"
+  },
+  {
+   "ts": "2026-12-07T22:07:00+02:00",
+   "author": "1",
+   "text": "الغرفة المشتركة بقت شغالة: المهام والأصول والسجل في ملف JSON واحد على ريبو ops-room. أي حد يكتب في الملف، الصفحة تعرضه."
+  }
+ ]
+}
